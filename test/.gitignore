@@ -1,0 +1,10 @@
+/test
+/test-cmd
+/*.lo
+/*.o
+/*.slo
+/.libs/
+/.deps/
+/test.log
+/test.trs
+/.dirstamp
