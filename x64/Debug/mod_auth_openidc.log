@@ -1,0 +1,56 @@
+﻿  stdafx.cpp
+  common.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cache\common.c(50,10): fatal error C1083: Cannot open include file: 'cache/cache.h': No such file or directory
+  file.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cache\file.c(46,10): fatal error C1083: Cannot open include file: 'cfg/cache.h': No such file or directory
+  memcache.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cache\memcache.c(46,10): fatal error C1083: Cannot open include file: 'cfg/cache.h': No such file or directory
+  redis.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cache\redis.c(46,10): fatal error C1083: Cannot open include file: 'cache/redis.h': No such file or directory
+  shm.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cache\shm.c(47,10): fatal error C1083: Cannot open include file: 'cache/cache.h': No such file or directory
+  authz.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\authz.c(43,10): fatal error C1083: Cannot open include file: 'cfg/dir.h': No such file or directory
+  content.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\content.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  discovery.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\discovery.c(43,10): fatal error C1083: Cannot open include file: 'cfg/dir.h': No such file or directory
+  info.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\info.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  jwks.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\jwks.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  logout.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\logout.c(43,10): fatal error C1083: Cannot open include file: 'cfg/dir.h': No such file or directory
+  refresh.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\refresh.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  request.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\request.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  request_uri.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\request_uri.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  response.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\response.c(43,10): fatal error C1083: Cannot open include file: 'cfg/dir.h': No such file or directory
+  revoke.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\revoke.c(43,10): fatal error C1083: Cannot open include file: 'handle/handle.h': No such file or directory
+  session_management.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\session_management.c(43,10): fatal error C1083: Cannot open include file: 'cfg/dir.h': No such file or directory
+  userinfo.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\userinfo.c(43,10): fatal error C1083: Cannot open include file: 'cfg/provider.h': No such file or directory
+  http.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.c(51,10): fatal error C1083: Cannot open include file: 'curl/curl.h': No such file or directory
+  jose.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.h(56,10): fatal error C1083: Cannot open include file: 'cjose/cjose.h': No such file or directory
+  Generating Code...
+  Compiling...
+  metadata.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.h(55,10): fatal error C1083: Cannot open include file: 'jansson.h': No such file or directory
+  metrics.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.h(55,10): fatal error C1083: Cannot open include file: 'jansson.h': No such file or directory
+  mod_auth_openidc.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.h(55,10): fatal error C1083: Cannot open include file: 'jansson.h': No such file or directory
+  oauth.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.h(55,10): fatal error C1083: Cannot open include file: 'jansson.h': No such file or directory
+  pcre_subst.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\pcre_subst.c(44,10): fatal error C1083: Cannot open include file: 'pcre.h': No such file or directory
+  util.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.h(55,10): fatal error C1083: Cannot open include file: 'jansson.h': No such file or directory
+  Generating Code...

@@ -8,8 +8,10 @@ rem 2) build.cmd
 rem the output is in the target folder.
 set yourcompany=dematic
 
-set FILE=target\mod_auth_openidc-2.4.15_7-win64-VS16.zip
+rem set FILE=target\mod_auth_openidc-2.4.15_7-win64-VS16.zip
+set FILE=target\mod_auth_openidc-2.4.17.1-win64-VS16.zip
 set EXTRAS=-Dfile=%FILE% -Durl=https://artifactory.%yourcompany%.com/artifactory/ThirdParty -DrepositoryId=ThirdParty -DgeneratePom=true
-call mvn -B deploy:deploy-file -DgroupId=COTS.Apache.httpd -DartifactId=mod_auth_openidc -Dversion=2.4.15_7 -Dclassifier=win64-VS16 -Dpackaging=zip %EXTRAS%
+rem call mvn -B deploy:deploy-file -DgroupId=COTS.Apache.httpd -DartifactId=mod_auth_openidc -Dversion=2.4.15_7 -Dclassifier=win64-VS16 -Dpackaging=zip %EXTRAS%
+call mvn -B deploy:deploy-file -DgroupId=COTS.Apache.httpd -DartifactId=mod_auth_openidc -Dversion=2.4.17_1 -Dclassifier=win64-VS16 -Dpackaging=zip %EXTRAS%
 
 pause

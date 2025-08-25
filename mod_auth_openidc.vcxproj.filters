@@ -36,9 +36,6 @@
     <ClInclude Include="src\mod_auth_openidc.h">
       <Filter>src</Filter>
     </ClInclude>
-    <ClInclude Include="src\parse.h">
-      <Filter>src</Filter>
-    </ClInclude>
     <ClInclude Include="src\pcre_subst.h">
       <Filter>src</Filter>
     </ClInclude>
@@ -62,9 +59,6 @@
     <ClCompile Include="stdafx.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="src\config.c">
-      <Filter>src</Filter>
-    </ClCompile>
     <ClCompile Include="src\jose.c">
       <Filter>src</Filter>
     </ClCompile>
@@ -77,13 +71,7 @@
     <ClCompile Include="src\oauth.c">
       <Filter>src</Filter>
     </ClCompile>
-    <ClCompile Include="src\parse.c">
-      <Filter>src</Filter>
-    </ClCompile>
     <ClCompile Include="src\pcre_subst.c">
-      <Filter>src</Filter>
-    </ClCompile>
-    <ClCompile Include="src\proto.c">
       <Filter>src</Filter>
     </ClCompile>
     <ClCompile Include="src\session.c">
@@ -151,6 +139,75 @@
     </ClCompile>
     <ClCompile Include="src\http.c">
       <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\handle\dpop.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\cache.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\cfg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\cmds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\dir.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\oauth.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\parse.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cfg\provider.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\auth.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\discovery.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\dpop.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\id_token.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\jwks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\jwt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\pkce.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\profile.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\proto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\request.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\response.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\state.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\token.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proto\userinfo.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\state.c">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

@@ -1,0 +1,106 @@
+﻿  common.c
+  file.c
+  shm.c
+  authz.c
+  content.c
+  discovery.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\discovery.c(286,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\discovery.c(427,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  info.c
+  jwks.c
+  logout.c
+  refresh.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\refresh.c(154,38): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  request.c
+  request_uri.c
+  response.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\response.c(487,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  revoke.c
+  session_management.c
+  userinfo.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\handle\userinfo.c(289,109): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+  http.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.c(527,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\http.c(1243,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  jose.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(376,56): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(497,56): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(919,33): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(925,45): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(1144,66): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(1211,74): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(1217,40): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(1413,91): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(1532,41): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\jose.c(1627,57): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  metadata.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\metadata.c(149,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  metrics.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\metrics.c(376,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Compiling...
+  mod_auth_openidc.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\mod_auth_openidc.c(78,1): warning C4267: 'initializing': conversion from 'size_t' to 'const int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\mod_auth_openidc.c(789,1): warning C4819: The file contains a character that cannot be represented in the current code page (932). Save the file in Unicode format to prevent data loss
+  oauth.c
+  pcre_subst.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\pcre_subst.c(131,2): warning C4090: 'function': different 'const' qualifiers
+  util.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(337,69): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(343,37): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(511,1): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1402,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1403,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1492,74): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1713,54): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1732,34): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1815,41): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1819,38): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\util.c(1865,104): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+  dpop.c
+  cache.c
+  cfg.c
+  cmds.c
+  dir.c
+  oauth.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cfg\oauth.c(285,35): warning C4311: 'type cast': pointer truncation from 'void *' to 'long'
+  parse.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cfg\parse.c(384,39): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cfg\parse.c(416,32): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cfg\parse.c(466,33): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cfg\parse.c(471,32): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\cfg\parse.c(536,1): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  provider.c
+  auth.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\proto\auth.c(140,35): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+  discovery.c
+  dpop.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\proto\dpop.c(107,34): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+  id_token.c
+  jwks.c
+  jwt.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\proto\jwt.c(103,1): warning C4244: 'initializing': conversion from 'double' to 'apr_time_t', possible loss of data
+  pkce.c
+  profile.c
+  proto.c
+  request.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\proto\request.c(478,72): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+  response.c
+  state.c
+  token.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\proto\token.c(195,50): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  userinfo.c
+  session.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\session.c(378,58): warning C4244: 'function': conversion from '__int64' to 'int', possible loss of data
+  state.c
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\state.c(80,53): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\state.c(88,53): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\src\state.c(100,51): warning C4267: 'function': conversion from 'size_t' to 'unsigned int', possible loss of data
+  stdafx.cpp
+     Creating library C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\x64\Release\mod_auth_openidc.lib and object C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\x64\Release\mod_auth_openidc.exp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 1339 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  mod_auth_openidc.vcxproj -> C:\Users\sumic\Downloads\07_SSO認証\mod_auth_openidc-master\x64\Release\mod_auth_openidc.dll
+  'pwsh.exe' は、内部コマンドまたは外部コマンド、
+  操作可能なプログラムまたはバッチ ファイルとして認識されていません。
